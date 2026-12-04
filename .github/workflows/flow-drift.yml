@@ -12,20 +12,36 @@ on:
   schedule:
     - cron: '17 3 * * 1'   # weekly, Monday 03:17 UTC (same cadence as gp upstream)
   workflow_dispatch:
+  # Smoke-test edits to this workflow before merge: the 2026-11-30 scope-step
+  # bug went unnoticed because only cron could run it. Data directories are
+  # deliberately excluded — drift in contract data is reported by the weekly
+  # run, not gated on PRs. NOTE: if this workflow is ever made a required
+  # check, PRs not touching these paths will pend forever.
+  pull_request:
+    paths:
+      - '.github/workflows/flow-drift.yml'
+      - 'scripts/flow-lib.js'
+      - 'flow/scripts/**'
+      - 'flow/lib/**' # check-deployments.js requires ../lib/contracts.js
 
 permissions:
   contents: read
   issues: write
 
+concurrency:
+  group: flow-drift-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   drift:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Compute non-baseline scope
         id: scope
@@ -44,8 +60,12 @@ jobs:
           }
           const all = L.flowIds();
           const scope = all.filter((id) => !owned.has(id));
+          // stdout is redirected into $GITHUB_OUTPUT: `ids=` must stay the
+          // ONLY stdout line — anything else fails the step ("Invalid format").
           console.log(`ids=${scope.join(',')}`);
-          console.log(`::notice::flow drift scope: ${scope.length} of ${all.length} contracts (baseline owns ${owned.size})`);
+          const summary = `flow drift scope: ${scope.length} of ${all.length} contracts (baseline owns ${owned.size})`;
+          console.error(summary);
+          if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + '\n');
           EOF
 
       - id: check
@@ -56,10 +76,17 @@ jobs:
           node flow/scripts/check-deployments.js --only "${{ steps.scope.outputs.ids }}" --report drift.md
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
+      # Distinguish mechanical failure from real drift: the checker exits 1 on
+      # drift but always writes the report; a crash before writing must fail
+      # the job red instead of silently reporting "drift" via issue.
+      - name: Assert drift report was produced
+        run: test -s drift.md
+
       # same single-issue pattern as gp upstream: comment on the open issue,
       # open one if none. Drift is fixed by hand (check-deployments.js --write
-      # locally), never by this workflow.
-      - if: steps.check.outputs.code != '0'
+      # locally), never by this workflow. Skipped on pull_request: the smoke
+      # run has a read-only token and drift is never the PR author's fault.
+      - if: github.event_name != 'pull_request' && steps.check.outputs.code != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -67,3 +94,16 @@ jobs:
           existing=$(gh issue list --state open --label deployment-drift --json number --jq '.[0].number')
           gh label create deployment-drift --color d93f0b --force >/dev/null 2>&1 || true
           if [ -n "$existing" ]; then gh issue comment "$existing" --body-file drift.md; else gh issue create --title "$title" --label deployment-drift --body-file drift.md; fi
+
+      # A red scheduled run notifies nobody — the 2026-11-30 scope-step
+      # failure went unnoticed for a week. Surface mechanical failures as a
+      # single rolling issue, same pattern as drift reports.
+      - if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Flow drift workflow failed ($(date -u +%F))"
+          existing=$(gh issue list --state open --label workflow-failure --json number --jq '.[0].number')
+          gh label create workflow-failure --color b60205 --force >/dev/null 2>&1 || true
+          body="The weekly flow-drift run failed before completing: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ -n "$existing" ]; then gh issue comment "$existing" --body "$body"; else gh issue create --title "$title" --label workflow-failure --body "$body"; fi
