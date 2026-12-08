@@ -5,8 +5,8 @@
 - id: `rgbpp_lock` · lock script · networks: mainnet, testnet · tags: btc, open-source, community, p-rgbpp
 - links: page https://retricsu.github.io/community-scripts/rgbpp_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
 - source: [utxostack/rgbpp@4abd216d](https://github.com/utxostack/rgbpp/tree/4abd216dbd5d25b8f59e843de39643f9b7513f9d) · [contracts/rgbpp-lock/src/main.rs](https://github.com/utxostack/rgbpp/blob/4abd216dbd5d25b8f59e843de39643f9b7513f9d/contracts/rgbpp-lock/src/main.rs) · [crates/core](https://github.com/utxostack/rgbpp/blob/4abd216dbd5d25b8f59e843de39643f9b7513f9d/crates/core) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
-- binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
-- on-chain data checked: 2026-10-20
+- binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted); mainnet and BTC-testnet3 code cells were upgraded in place on 2026-11-25 / 2026-11-23 (UTC+8) to the binary published by RGBPlusPlus/rgbpp (fork of utxostack/rgbpp) CI artifact contract-binaries-0c30420, whose manifest lists this ckb_data_hash; the BTC-signet testnet deployment was not upgraded
+- on-chain data checked: 2026-12-08
 - contributors: [@jjyr](https://github.com/jjyr)
 
 ## Deployments
@@ -14,24 +14,24 @@
 ### mainnet — rgbpp-sdk packages/ckb/src/constants
 
 - code_hash: `0xbc6c568a1a0d0a09f6844dc9d74ddb4343c32143ff25f727c59edf4fb72d6936` · hash_type: `type`
-- deployed in tx [`0xcb4d9f9726e66306bfda6359d39d3bea8b4e5345d0f95f26a3e51626ebe82a63`](https://explorer.nervos.org/transaction/0xcb4d9f9726e66306bfda6359d39d3bea8b4e5345d0f95f26a3e51626ebe82a63) (block 17659453) · data_hash `0x1c629e18b5b072b44c8befe045ce78ea662bac8dafe614e89629e6b688601324` · type_id args `0x68ad3d9e0bb9ea841a5d1fcd600137bd3f45401e759e353121f26cd0d981452f`
+- deployed in tx [`0x52e22723e84433e8b375c175f4bf3a071be81e138b0a2c83cd7838443912ecc7`](https://explorer.nervos.org/transaction/0x52e22723e84433e8b375c175f4bf3a071be81e138b0a2c83cd7838443912ecc7) (block 21102256) · data_hash `0x6bc1ed255c58ae71f7b90bb9f7658ef34aacd9984b83210e115aa15f4a9138ad` · type_id args `0x68ad3d9e0bb9ea841a5d1fcd600137bd3f45401e759e353121f26cd0d981452f`
 
 ```json
 {
   "script": { "code_hash": "0xbc6c568a1a0d0a09f6844dc9d74ddb4343c32143ff25f727c59edf4fb72d6936", "hash_type": "type", "args": "<args>" },
-  "cell_dep": { "out_point": { "tx_hash": "0xcb4d9f9726e66306bfda6359d39d3bea8b4e5345d0f95f26a3e51626ebe82a63", "index": "0x0" }, "dep_type": "code" }
+  "cell_dep": { "out_point": { "tx_hash": "0x52e22723e84433e8b375c175f4bf3a071be81e138b0a2c83cd7838443912ecc7", "index": "0x0" }, "dep_type": "code" }
 }
 ```
 
 ### testnet — rgbpp-sdk (BTC testnet3)
 
 - code_hash: `0x61ca7a4796a4eb19ca4f0d065cb9b10ddcf002f10f7cbb810c706cb6bb5c3248` · hash_type: `type`
-- deployed in tx [`0x0d1567da0979f78b297d5311442669fbd1bd853c8be324c5ab6da41e7a1ed6e5`](https://testnet.explorer.nervos.org/transaction/0x0d1567da0979f78b297d5311442669fbd1bd853c8be324c5ab6da41e7a1ed6e5) (block 18311920) · data_hash `0x7e458568bc12ba00bfb10ec1805a485ee1c14b16f4a6930ce1498e2e36e6374a` · type_id args `0xa3bc8441df149def76cfe15fec7b1e51d949548bc27fb7a75e9d4b3ef1c12c7f`
+- deployed in tx [`0x43eec662dba4416b2acefb978df762f86a2e8eade2da815152081030f8adf74d`](https://testnet.explorer.nervos.org/transaction/0x43eec662dba4416b2acefb978df762f86a2e8eade2da815152081030f8adf74d) (block 23154215) · data_hash `0x6bc1ed255c58ae71f7b90bb9f7658ef34aacd9984b83210e115aa15f4a9138ad` · type_id args `0xa3bc8441df149def76cfe15fec7b1e51d949548bc27fb7a75e9d4b3ef1c12c7f`
 
 ```json
 {
   "script": { "code_hash": "0x61ca7a4796a4eb19ca4f0d065cb9b10ddcf002f10f7cbb810c706cb6bb5c3248", "hash_type": "type", "args": "<args>" },
-  "cell_dep": { "out_point": { "tx_hash": "0x0d1567da0979f78b297d5311442669fbd1bd853c8be324c5ab6da41e7a1ed6e5", "index": "0x0" }, "dep_type": "code" }
+  "cell_dep": { "out_point": { "tx_hash": "0x43eec662dba4416b2acefb978df762f86a2e8eade2da815152081030f8adf74d", "index": "0x0" }, "dep_type": "code" }
 }
 ```
 

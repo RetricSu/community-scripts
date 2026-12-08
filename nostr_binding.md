@@ -4,7 +4,7 @@
 - links: all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
 - source: [cryptape/nostr-binding@eef134e0](https://github.com/cryptape/nostr-binding/tree/eef134e0a09dd07ccc367eb4eca84c1a5a73fb8b) · [contracts/nostr-binding/src](https://github.com/cryptape/nostr-binding/blob/eef134e0a09dd07ccc367eb4eca84c1a5a73fb8b/contracts/nostr-binding/src) (default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified)
 - binary vs source: unverified (deployed binary not matched to the source) — deployment provenance confirmed against the repo's own deployment records (deployment/mainnet/nostr-binding-type-script/migrations/2024-07-18-010238.json; deployment/mainnet/nostr-binding-type-script/migrations/2026-01-14-050950.json; deployment/testnet/nostr-binding-type-script/migrations/2024-07-03-014444.json); no committed binary or checksum at the recorded commit, so the build itself is not verified (reproducible build not attempted)
-- on-chain data checked: 2026-12-07
+- on-chain data checked: 2026-12-08
 
 ## Deployments
 

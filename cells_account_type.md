@@ -5,8 +5,8 @@
 - id: `cells_account_type` · type script · networks: mainnet, testnet · tags: identity, open-source, community, p-cells
 - links: page https://retricsu.github.io/community-scripts/cells_account_type.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
 - source: [LusoCryptoLabs/cells-contracts@6d29dab2](https://github.com/LusoCryptoLabs/cells-contracts/tree/6d29dab2770fa0980e13b9cbeefff0c844ef4101) · [contracts/account-cell-type/src/main.rs](https://github.com/LusoCryptoLabs/cells-contracts/blob/6d29dab2770fa0980e13b9cbeefff0c844ef4101/contracts/account-cell-type/src/main.rs) · [crates/cells-core/src/lib.rs](https://github.com/LusoCryptoLabs/cells-contracts/blob/6d29dab2770fa0980e13b9cbeefff0c844ef4101/crates/cells-core/src/lib.rs) (commit read after #5 plain-payment fix (2026-11-06 mainnet upgrade); docs/TRUST.md hashes)
-- binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted); mainnet data hash matches docs/TRUST.md at recorded commit (script does not treat TRUST.md as checksum evidence); testnet hash also upgraded on-chain (TRUST.md testnet table may lag)
-- on-chain data checked: 2026-11-09
+- binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted); mainnet data hash matches docs/TRUST.md at recorded commit (script does not treat TRUST.md as checksum evidence); testnet account-cell-type and sale-lock were upgraded in place again on 2026-11-27/28/29 (UTC+8); cellula-sdk 0.3.22 names the 2026-11-29 code cells, and testnet now writes AccountData layout 4 (owner/manager as whole lock hashes), which this page's v3-only decoder does not parse; the public cells-contracts source is unchanged since 6d29dab
+- on-chain data checked: 2026-12-08
 - contributors: [@LusoCryptoLabs](https://github.com/LusoCryptoLabs)
 
 ## Deployments
@@ -26,12 +26,12 @@
 ### testnet — cellula-sdk@0.2.1 deployments.js CELLS_DEPLOYMENT_TESTNET.account
 
 - code_hash: `0xe0706b176678181d982290d93dfcd82098e60cceaa4a87f10f32dcbcc91df1d9` · hash_type: `type`
-- deployed in tx [`0x1d791fd5f8edfa9199346ff8ec19d0d341a3adb4f43c26ea32a4d59b94fc1eab`](https://testnet.explorer.nervos.org/transaction/0x1d791fd5f8edfa9199346ff8ec19d0d341a3adb4f43c26ea32a4d59b94fc1eab) (block 22975812) · data_hash `0x7fbd4d36d9b467d894919ba5cfdf1e7040223535178c671931a98267eeccff06` · type_id args `0x4b33dfe66b3f11ca7ac2626bd538d2933f3ebfda237c2c2a185a961b2d7a98f0`
+- deployed in tx [`0x188d2103c980b03d5eca008f30686e2fb92c34894467431b08e557971ca3cd93`](https://testnet.explorer.nervos.org/transaction/0x188d2103c980b03d5eca008f30686e2fb92c34894467431b08e557971ca3cd93) (block 23213534) · data_hash `0xae2f3f10432e7635774b5a2cd9f9496482db53d001fff2461f54358d245d94e5` · type_id args `0x4b33dfe66b3f11ca7ac2626bd538d2933f3ebfda237c2c2a185a961b2d7a98f0`
 
 ```json
 {
   "script": { "code_hash": "0xe0706b176678181d982290d93dfcd82098e60cceaa4a87f10f32dcbcc91df1d9", "hash_type": "type", "args": "<args>" },
-  "cell_dep": { "out_point": { "tx_hash": "0x1d791fd5f8edfa9199346ff8ec19d0d341a3adb4f43c26ea32a4d59b94fc1eab", "index": "0x0" }, "dep_type": "code" }
+  "cell_dep": { "out_point": { "tx_hash": "0x188d2103c980b03d5eca008f30686e2fb92c34894467431b08e557971ca3cd93", "index": "0x0" }, "dep_type": "code" }
 }
 ```
 
