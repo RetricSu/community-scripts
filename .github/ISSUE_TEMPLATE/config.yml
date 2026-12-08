@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
   - name: Adding a contract guide
-    url: https://github.com/RetricSu/community-scripts/blob/master/flow/docs/ADD_CONTRACT.md
+    url: https://github.com/ckb-devrel/community-scripts/blob/master/flow/docs/ADD_CONTRACT.md
     about: Full steps for adding a contract, manually or with an agent

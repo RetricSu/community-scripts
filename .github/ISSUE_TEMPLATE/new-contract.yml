@@ -10,7 +10,7 @@ body:
 
         **Option 1: with an AI agent (recommended)**
         1. Send this to an agent that can read code and run commands (Cursor / Claude Code / Codex, etc.):
-           > Read https://raw.githubusercontent.com/RetricSu/community-scripts/master/flow/skills/ckb-contract-flow/SKILL.md and follow its steps to generate the contract cell-flow HTML for <contract repo URL or local path>
+           > Read https://raw.githubusercontent.com/ckb-devrel/community-scripts/master/flow/skills/ckb-contract-flow/SKILL.md and follow its steps to generate the contract cell-flow HTML for <contract repo URL or local path>
         2. The agent generates `flow/contracts/<id>/{spec.json, plugin.js, tests.json, meta.json}`.
         3. The agent runs and must pass all checks:
            ```bash
@@ -21,7 +21,7 @@ body:
         4. After reviewing, have the agent open a PR (branch `contract/<id>`, tick every item in the PR template checklist). To get attribution, add your GitHub username to `contributors` in `meta.json` (optional).
 
         **Option 2: manually**
-        `node flow/scripts/new-contract.js <id> --kind lock|type` generates the skeleton; fill it in following [flow/docs/ADD_CONTRACT.md](https://github.com/RetricSu/community-scripts/blob/master/flow/docs/ADD_CONTRACT.md).
+        `node flow/scripts/new-contract.js <id> --kind lock|type` generates the skeleton; fill it in following [flow/docs/ADD_CONTRACT.md](https://github.com/ckb-devrel/community-scripts/blob/master/flow/docs/ADD_CONTRACT.md).
 
         **Just requesting?** Fill in the fields below — a maintainer or agent will follow up.
   - type: input

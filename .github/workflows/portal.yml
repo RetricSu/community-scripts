@@ -41,7 +41,7 @@ jobs:
         env:
           # absolute links in llms.txt / <id>.md / decode-tx.js (gp generator
           # defaults to its own upstream Pages URL without this)
-          SITE_URL: https://retricsu.github.io/community-scripts
+          SITE_URL: https://ckb-devrel.github.io/community-scripts
         run: node flow/gen.js --all portal
 
       - name: Upload portal artifact
