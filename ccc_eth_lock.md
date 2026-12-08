@@ -1,7 +1,7 @@
 # ccc_eth_lock
 
 - id: `ccc_eth_lock` · undefined script · networks: testnet · tags: identity, open-source, community
-- links: all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [ckb-devrel/ccc-locks@8c8dc2fc](https://github.com/ckb-devrel/ccc-locks/tree/8c8dc2fc7db45a802af024a5d1817137962480cf) · [contracts/ccc-eth-lock/src/entry.rs](https://github.com/ckb-devrel/ccc-locks/blob/8c8dc2fc7db45a802af024a5d1817137962480cf/contracts/ccc-eth-lock/src/entry.rs) (default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified)
 - binary vs source: unverified (deployed binary not matched to the source) — deployment provenance confirmed against the repo's own deployment records (deployment/testnet/eth-lock/migrations/2024-08-02-064738.json); no committed binary or checksum at the recorded commit, so the build itself is not verified (reproducible build not attempted)
 - on-chain data checked: 2026-12-08

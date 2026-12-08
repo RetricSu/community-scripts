@@ -3,7 +3,7 @@
 > Source: nervosnetwork/ckb-cheque-script / src/entry.rs, claim.rs, withdraw.rs　·　mainnet 0xe4d4…fb0c / testnet 0x60d5…0d5b, hash_type type (RFC 0039)
 
 - id: `cheque` · lock script · networks: mainnet, testnet · tags: token, defi, open-source, nervos
-- links: page https://retricsu.github.io/community-scripts/cheque.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/cheque.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/ckb-cheque-script@4ca3e62a](https://github.com/nervosnetwork/ckb-cheque-script/tree/4ca3e62ae39c32cfcc061905515a2856cad03fd8) · [contracts/ckb-cheque-script/src](https://github.com/nervosnetwork/ckb-cheque-script/blob/4ca3e62ae39c32cfcc061905515a2856cad03fd8/contracts/ckb-cheque-script/src) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

@@ -3,7 +3,7 @@
 > Source: sporeprotocol/spore-contract / contracts/cluster/src/entry.rs　·　mainnet 0x7366…0075 (data1) / testnet v2 0x0bbe…9058, v1 0x598d…6080 (data1) (spore-sdk)
 
 - id: `cluster` · type script · networks: mainnet, testnet · tags: nft, open-source, community, p-spore
-- links: page https://retricsu.github.io/community-scripts/cluster.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/cluster.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [sporeprotocol/spore-contract@9a6010e4](https://github.com/sporeprotocol/spore-contract/tree/9a6010e43ffd09ac9e6fe7ee389cc915e3e4f999) · [contracts/cluster/src/entry.rs](https://github.com/sporeprotocol/spore-contract/blob/9a6010e43ffd09ac9e6fe7ee389cc915e3e4f999/contracts/cluster/src/entry.rs) · [lib/errors/src/error.rs](https://github.com/sporeprotocol/spore-contract/blob/9a6010e43ffd09ac9e6fe7ee389cc915e3e4f999/lib/errors/src/error.rs) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — hash appears in the repo only as a deployment record or doc, which does not prove the recorded commit builds this binary (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

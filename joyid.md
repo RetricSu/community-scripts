@@ -1,7 +1,7 @@
 # JoyID lock
 
 - id: `joyid` · lock script · networks: mainnet, testnet · tags: identity, no-source, community
-- links: all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: no public source
 - binary vs source: no public source
 - on-chain data checked: 2026-10-20

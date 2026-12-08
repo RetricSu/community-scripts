@@ -3,7 +3,7 @@
 > Source: mainnet code cell data hash = xUDT 0x50bd…1b95 → ckb-production-scripts/c/xudt_rce.c　·　mainnet 0xbfa3…6bfc / testnet 0xcc9d…7037, hash_type type (CKB Explorer registry)
 
 - id: `usdi` · type script · networks: mainnet, testnet · tags: token, open-source, community
-- links: page https://retricsu.github.io/community-scripts/usdi.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/usdi.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/ckb-production-scripts@26b0b4f1](https://github.com/nervosnetwork/ckb-production-scripts/tree/26b0b4f15bb6eeb268b70d7ae006e244b7c06649) · [c/xudt_rce.c](https://github.com/nervosnetwork/ckb-production-scripts/blob/26b0b4f15bb6eeb268b70d7ae006e244b7c06649/c/xudt_rce.c) · [c/rce.h](https://github.com/nervosnetwork/ckb-production-scripts/blob/26b0b4f15bb6eeb268b70d7ae006e244b7c06649/c/rce.h) · [build.rs](https://github.com/nervosnetwork/ckb-production-scripts/blob/26b0b4f15bb6eeb268b70d7ae006e244b7c06649/build.rs) (xUDT source; build.rs at this commit pins the xudt_rce binary hash 0x50bd8d66…1b95, which equals the mainnet USDI code cell data hash (pinned since abdcb117, 2023-03-01). Testnet USDI binary not matched.)
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-11-06

@@ -3,7 +3,7 @@
 > Source: ickb/contracts / scripts/contracts/owned_owner/src　·　mainnet code_hash 0xacc7…1bd0 (data1)
 
 - id: `owned_owner` · lock script · networks: mainnet · tags: defi, open-source, community, p-ickb
-- links: page https://retricsu.github.io/community-scripts/owned_owner.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/owned_owner.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [ickb/contracts@c951927e](https://github.com/ickb/contracts/tree/c951927e35fb5d4a13e28c5e55687d49cea7ca05) · [scripts/contracts/owned_owner/src](https://github.com/ickb/contracts/blob/c951927e35fb5d4a13e28c5e55687d49cea7ca05/scripts/contracts/owned_owner/src) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: verified (deployed binary matches the source) — deployed data hash matches a binary / checksum in the repo at the recorded commit
 - on-chain data checked: 2026-10-20

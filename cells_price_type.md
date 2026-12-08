@@ -3,7 +3,7 @@
 > Source: LusoCryptoLabs/cells-contracts @34dad3c / contracts/price-cell-type/src/main.rs + cells-core　·　mainnet 0x97bf…d4f9 / testnet 0xe105…4294 (type, cellula-sdk)
 
 - id: `cells_price_type` · type script · networks: mainnet, testnet · tags: identity, open-source, community, p-cells
-- links: page https://retricsu.github.io/community-scripts/cells_price_type.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/cells_price_type.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [LusoCryptoLabs/cells-contracts@6d29dab2](https://github.com/LusoCryptoLabs/cells-contracts/tree/6d29dab2770fa0980e13b9cbeefff0c844ef4101) · [contracts/price-cell-type/src/main.rs](https://github.com/LusoCryptoLabs/cells-contracts/blob/6d29dab2770fa0980e13b9cbeefff0c844ef4101/contracts/price-cell-type/src/main.rs) · [crates/cells-core/src/lib.rs](https://github.com/LusoCryptoLabs/cells-contracts/blob/6d29dab2770fa0980e13b9cbeefff0c844ef4101/crates/cells-core/src/lib.rs) (commit read after #5 plain-payment fix (2026-11-06 mainnet upgrade); docs/TRUST.md hashes)
 - binary vs source: unverified (deployed binary not matched to the source) — hash appears in the repo only as a deployment record or doc, which does not prove the recorded commit builds this binary (reproducible build not attempted)
 - on-chain data checked: 2026-11-09

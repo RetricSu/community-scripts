@@ -3,7 +3,7 @@
 > Source: ckb-devrel/ckb-proxy-locks / contracts/always-success/src/entry.rs　·　0x3b52…f7f1 (data1, same on mainnet and testnet)
 
 - id: `always_success` · lock script · networks: mainnet, testnet · tags: proxy, open-source, nervos, p-proxy-locks
-- links: page https://retricsu.github.io/community-scripts/always_success.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/always_success.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [ckb-devrel/ckb-proxy-locks@38b7e1df](https://github.com/ckb-devrel/ckb-proxy-locks/tree/38b7e1df19828f2203c01b30340be26691b70d7a) · [contracts/always-success/src/main.rs](https://github.com/ckb-devrel/ckb-proxy-locks/blob/38b7e1df19828f2203c01b30340be26691b70d7a/contracts/always-success/src/main.rs) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

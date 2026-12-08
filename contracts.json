@@ -1,9 +1,9 @@
 {
- "generator": "https://github.com/RetricSu/community-scripts",
- "commit": "50c729460cd6d9f4d8fa5c225f460424d9a0a7f1",
- "site": "https://retricsu.github.io/community-scripts/",
- "llms": "https://retricsu.github.io/community-scripts/llms.txt",
- "decoder": "https://retricsu.github.io/community-scripts/decode-tx.js",
+ "generator": "https://github.com/ckb-devrel/community-scripts",
+ "commit": "65c53f2f89fdef1199e2aabcce5055509f404dd8",
+ "site": "https://ckb-devrel.github.io/community-scripts/",
+ "llms": "https://ckb-devrel.github.io/community-scripts/llms.txt",
+ "decoder": "https://ckb-devrel.github.io/community-scripts/decode-tx.js",
  "contracts": [
   {
    "id": "acp",
@@ -23,8 +23,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/acp.md",
-   "page": "https://retricsu.github.io/community-scripts/acp.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/acp.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/acp.html",
    "transitions": [
     {
      "tag": "A",
@@ -182,8 +182,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/always_success.md",
-   "page": "https://retricsu.github.io/community-scripts/always_success.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/always_success.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/always_success.html",
    "transitions": [
     {
      "tag": "A",
@@ -290,8 +290,8 @@
     "cryptape",
     "p-rgbpp"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/btc_spv_type_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/btc_spv_type_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/btc_spv_type_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/btc_spv_type_lock.html",
    "transitions": [
     {
      "tag": "0 → 1 + n",
@@ -423,8 +423,8 @@
     "community",
     "p-rgbpp"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/btc_time_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/btc_time_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/btc_time_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/btc_time_lock.html",
    "transitions": [
     {
      "tag": "1 → 1",
@@ -581,8 +581,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ccbtc_asset.md",
-   "page": "https://retricsu.github.io/community-scripts/ccbtc_asset.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ccbtc_asset.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/ccbtc_asset.html",
    "transitions": [
     {
      "tag": "?",
@@ -654,7 +654,7 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ccc_btc_lock.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ccc_btc_lock.md",
    "page": null,
    "transitions": [],
    "match": [],
@@ -722,7 +722,7 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ccc_eth_lock.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ccc_eth_lock.md",
    "page": null,
    "transitions": [],
    "match": [],
@@ -790,7 +790,7 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ccc_sol_lock.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ccc_sol_lock.md",
    "page": null,
    "transitions": [],
    "match": [],
@@ -863,8 +863,8 @@
     "community",
     "p-cells"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cells_account_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/cells_account_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cells_account_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cells_account_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -988,8 +988,8 @@
     "community",
     "p-cells"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cells_account_type.md",
-   "page": "https://retricsu.github.io/community-scripts/cells_account_type.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cells_account_type.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cells_account_type.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -1158,8 +1158,8 @@
     "community",
     "p-cells"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cells_price_type.md",
-   "page": "https://retricsu.github.io/community-scripts/cells_price_type.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cells_price_type.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cells_price_type.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -1293,8 +1293,8 @@
     "community",
     "p-cells"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cells_sale_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/cells_sale_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cells_sale_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cells_sale_lock.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -1437,8 +1437,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cheque.md",
-   "page": "https://retricsu.github.io/community-scripts/cheque.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cheque.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cheque.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -1577,8 +1577,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ckbfs_v2.md",
-   "page": "https://retricsu.github.io/community-scripts/ckbfs_v2.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ckbfs_v2.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/ckbfs_v2.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -1809,8 +1809,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ckbfs_v3.md",
-   "page": "https://retricsu.github.io/community-scripts/ckbfs_v3.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ckbfs_v3.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/ckbfs_v3.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -2010,8 +2010,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ckbswap_amm.md",
-   "page": "https://retricsu.github.io/community-scripts/ckbswap_amm.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ckbswap_amm.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/ckbswap_amm.html",
    "transitions": [
     {
      "tag": "0 → State",
@@ -2074,8 +2074,8 @@
     "community",
     "p-spore"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cluster.md",
-   "page": "https://retricsu.github.io/community-scripts/cluster.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cluster.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cluster.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -2248,8 +2248,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cobuild_otx_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/cobuild_otx_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cobuild_otx_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cobuild_otx_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -2297,8 +2297,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/comp_shared_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/comp_shared_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/comp_shared_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/comp_shared_lock.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -2421,7 +2421,7 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cota.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cota.md",
    "page": null,
    "transitions": [],
    "match": [
@@ -2523,8 +2523,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/cota_registry.md",
-   "page": "https://retricsu.github.io/community-scripts/cota_registry.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/cota_registry.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/cota_registry.html",
    "transitions": [
     {
      "tag": "?",
@@ -2630,8 +2630,8 @@
     "community",
     "p-crowdcell"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/crowdcell_campaign.md",
-   "page": "https://retricsu.github.io/community-scripts/crowdcell_campaign.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/crowdcell_campaign.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/crowdcell_campaign.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -2743,8 +2743,8 @@
     "community",
     "p-crowdcell"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/crowdcell_campaign_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/crowdcell_campaign_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/crowdcell_campaign_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/crowdcell_campaign_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -2843,8 +2843,8 @@
     "community",
     "p-crowdcell"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/crowdcell_pledge.md",
-   "page": "https://retricsu.github.io/community-scripts/crowdcell_pledge.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/crowdcell_pledge.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/crowdcell_pledge.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -2960,8 +2960,8 @@
     "community",
     "p-crowdcell"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/crowdcell_pledge_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/crowdcell_pledge_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/crowdcell_pledge_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/crowdcell_pledge_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -3069,8 +3069,8 @@
     "community",
     "p-crowdcell"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/crowdcell_receipt.md",
-   "page": "https://retricsu.github.io/community-scripts/crowdcell_receipt.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/crowdcell_receipt.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/crowdcell_receipt.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -3179,8 +3179,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/did_ckb.md",
-   "page": "https://retricsu.github.io/community-scripts/did_ckb.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/did_ckb.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/did_ckb.html",
    "transitions": [
     {
      "tag": "A",
@@ -3316,7 +3316,7 @@
     "community",
     "p-spore"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/dob_0.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/dob_0.md",
    "page": null,
    "transitions": [],
    "match": [],
@@ -3402,7 +3402,7 @@
     "community",
     "p-spore"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/dob_1.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/dob_1.md",
    "page": null,
    "transitions": [],
    "match": [],
@@ -3499,8 +3499,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/dotbit_income.md",
-   "page": "https://retricsu.github.io/community-scripts/dotbit_income.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/dotbit_income.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/dotbit_income.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -3659,8 +3659,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/dotbit_reverse_record.md",
-   "page": "https://retricsu.github.io/community-scripts/dotbit_reverse_record.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/dotbit_reverse_record.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/dotbit_reverse_record.html",
    "transitions": [
     {
      "tag": "n → 0",
@@ -3804,8 +3804,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/dotbit_time_index_state.md",
-   "page": "https://retricsu.github.io/community-scripts/dotbit_time_index_state.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/dotbit_time_index_state.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/dotbit_time_index_state.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -3948,8 +3948,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/dotbit_time_info.md",
-   "page": "https://retricsu.github.io/community-scripts/dotbit_time_info.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/dotbit_time_info.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/dotbit_time_info.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -4093,8 +4093,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/easy_to_discover_type.md",
-   "page": "https://retricsu.github.io/community-scripts/easy_to_discover_type.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/easy_to_discover_type.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/easy_to_discover_type.html",
    "transitions": [
     {
      "tag": "A",
@@ -4199,8 +4199,8 @@
     "nervos",
     "p-fiber"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/fiber_commitment_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/fiber_commitment_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/fiber_commitment_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/fiber_commitment_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -4344,8 +4344,8 @@
     "nervos",
     "p-fiber"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/fiber_funding_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/fiber_funding_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/fiber_funding_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/fiber_funding_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -4476,8 +4476,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/flashsigner.md",
-   "page": "https://retricsu.github.io/community-scripts/flashsigner.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/flashsigner.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/flashsigner.html",
    "transitions": [
     {
      "tag": "?",
@@ -4589,8 +4589,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/force_bridge_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/force_bridge_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/force_bridge_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/force_bridge_lock.html",
    "transitions": [
     {
      "tag": "1 → N",
@@ -4726,8 +4726,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_challenge_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_challenge_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_challenge_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_challenge_lock.html",
    "transitions": [
     {
      "tag": "1 → 0",
@@ -4851,8 +4851,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_custodian_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_custodian_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_custodian_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_custodian_lock.html",
    "transitions": [
     {
      "tag": "1 → *",
@@ -4975,8 +4975,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_delegate_cell_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_delegate_cell_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_delegate_cell_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_delegate_cell_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -5021,8 +5021,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_deposit_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_deposit_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_deposit_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_deposit_lock.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -5159,8 +5159,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_eth_account_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_eth_account_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_eth_account_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_eth_account_lock.html",
    "transitions": [
     {
      "tag": "1 → 0",
@@ -5280,8 +5280,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_stake_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_stake_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_stake_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_stake_lock.html",
    "transitions": [
     {
      "tag": "1 → 1",
@@ -5409,8 +5409,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_state_validator.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_state_validator.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_state_validator.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_state_validator.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -5553,8 +5553,8 @@
     "nervos",
     "p-godwoken"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/godwoken_withdrawal_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/godwoken_withdrawal_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/godwoken_withdrawal_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/godwoken_withdrawal_lock.html",
    "transitions": [
     {
      "tag": "1 → 1",
@@ -5685,8 +5685,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/groth16_verifier.md",
-   "page": "https://retricsu.github.io/community-scripts/groth16_verifier.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/groth16_verifier.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/groth16_verifier.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -5807,8 +5807,8 @@
     "community",
     "p-ickb"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/ickb_logic.md",
-   "page": "https://retricsu.github.io/community-scripts/ickb_logic.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/ickb_logic.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/ickb_logic.html",
    "transitions": [
     {
      "tag": "Phase 1",
@@ -5917,8 +5917,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/input_type_proxy_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/input_type_proxy_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/input_type_proxy_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/input_type_proxy_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -6029,7 +6029,7 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/joyid.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/joyid.md",
    "page": null,
    "transitions": [],
    "match": [
@@ -6130,8 +6130,8 @@
     "community",
     "p-ickb"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/limit_order.md",
-   "page": "https://retricsu.github.io/community-scripts/limit_order.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/limit_order.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/limit_order.html",
    "transitions": [
     {
      "tag": "Mint",
@@ -6230,8 +6230,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/lock_proxy_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/lock_proxy_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/lock_proxy_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/lock_proxy_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -6334,8 +6334,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/mnft_class.md",
-   "page": "https://retricsu.github.io/community-scripts/mnft_class.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/mnft_class.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/mnft_class.html",
    "transitions": [
     {
      "tag": "0 → n",
@@ -6501,8 +6501,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/mnft_issuer.md",
-   "page": "https://retricsu.github.io/community-scripts/mnft_issuer.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/mnft_issuer.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/mnft_issuer.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -6671,8 +6671,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/mnft_nft.md",
-   "page": "https://retricsu.github.io/community-scripts/mnft_nft.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/mnft_nft.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/mnft_nft.html",
    "transitions": [
     {
      "tag": "0 → n",
@@ -6856,8 +6856,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/multisig_legacy.md",
-   "page": "https://retricsu.github.io/community-scripts/multisig_legacy.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/multisig_legacy.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/multisig_legacy.html",
    "transitions": [
     {
      "tag": "1 → N",
@@ -6974,8 +6974,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/multisig_v2.md",
-   "page": "https://retricsu.github.io/community-scripts/multisig_v2.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/multisig_v2.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/multisig_v2.html",
    "transitions": [
     {
      "tag": "1 → N",
@@ -7160,8 +7160,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/nervos_dao.md",
-   "page": "https://retricsu.github.io/community-scripts/nervos_dao.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/nervos_dao.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/nervos_dao.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -7287,8 +7287,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/nexisdao_type_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/nexisdao_type_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/nexisdao_type_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/nexisdao_type_lock.html",
    "transitions": [
     {
      "tag": "1 → *",
@@ -7378,8 +7378,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/noir_owned_counter.md",
-   "page": "https://retricsu.github.io/community-scripts/noir_owned_counter.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/noir_owned_counter.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/noir_owned_counter.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -7488,8 +7488,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/noir_private_tally.md",
-   "page": "https://retricsu.github.io/community-scripts/noir_private_tally.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/noir_private_tally.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/noir_private_tally.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -7596,7 +7596,7 @@
     "open-source",
     "cryptape"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/nostr_binding.md",
+   "doc": "https://ckb-devrel.github.io/community-scripts/nostr_binding.md",
    "page": null,
    "transitions": [],
    "match": [],
@@ -7694,8 +7694,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/nostr_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/nostr_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/nostr_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/nostr_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -7824,8 +7824,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/omnilock.md",
-   "page": "https://retricsu.github.io/community-scripts/omnilock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/omnilock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/omnilock.html",
    "transitions": [
     {
      "tag": "A",
@@ -7959,8 +7959,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/omnilock_v1.md",
-   "page": "https://retricsu.github.io/community-scripts/omnilock_v1.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/omnilock_v1.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/omnilock_v1.html",
    "transitions": [
     {
      "tag": "A",
@@ -8168,8 +8168,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/opticrum_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/opticrum_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/opticrum_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/opticrum_lock.html",
    "transitions": [
     {
      "tag": "0 → Order",
@@ -8298,8 +8298,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/output_type_proxy_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/output_type_proxy_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/output_type_proxy_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/output_type_proxy_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -8406,8 +8406,8 @@
     "community",
     "p-ickb"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/owned_owner.md",
-   "page": "https://retricsu.github.io/community-scripts/owned_owner.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/owned_owner.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/owned_owner.html",
    "transitions": [
     {
      "tag": "0 → 2",
@@ -8501,8 +8501,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/pw_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/pw_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/pw_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/pw_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -8638,8 +8638,8 @@
     "community",
     "p-rgbpp"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/rgbpp_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/rgbpp_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/rgbpp_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/rgbpp_lock.html",
    "transitions": [
     {
      "tag": "N → M",
@@ -8803,8 +8803,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/secp256k1_blake160.md",
-   "page": "https://retricsu.github.io/community-scripts/secp256k1_blake160.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/secp256k1_blake160.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/secp256k1_blake160.html",
    "transitions": [
     {
      "tag": "1 → N",
@@ -8918,8 +8918,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/session_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/session_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/session_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/session_lock.html",
    "transitions": [
     {
      "tag": "owner",
@@ -9036,8 +9036,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/shrincs_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/shrincs_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/shrincs_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/shrincs_lock.html",
    "transitions": [
     {
      "tag": "1 → N",
@@ -9138,8 +9138,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/single_use_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/single_use_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/single_use_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/single_use_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -9248,8 +9248,8 @@
     "open-source",
     "cryptape"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/sphincs_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/sphincs_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/sphincs_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/sphincs_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -9382,8 +9382,8 @@
     "community",
     "p-spore"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/spore.md",
-   "page": "https://retricsu.github.io/community-scripts/spore.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/spore.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/spore.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -9638,8 +9638,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/stablepp_asset.md",
-   "page": "https://retricsu.github.io/community-scripts/stablepp_asset.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/stablepp_asset.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/stablepp_asset.html",
    "transitions": [
     {
      "tag": "?",
@@ -9713,8 +9713,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/stablepp_intent_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/stablepp_intent_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/stablepp_intent_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/stablepp_intent_lock.html",
    "transitions": [
     {
      "tag": "?",
@@ -9788,8 +9788,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/stablepp_pool.md",
-   "page": "https://retricsu.github.io/community-scripts/stablepp_pool.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/stablepp_pool.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/stablepp_pool.html",
    "transitions": [
     {
      "tag": "?",
@@ -9863,8 +9863,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/stablepp_vault_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/stablepp_vault_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/stablepp_vault_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/stablepp_vault_lock.html",
    "transitions": [
     {
      "tag": "?",
@@ -9971,8 +9971,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/std_sudt.md",
-   "page": "https://retricsu.github.io/community-scripts/std_sudt.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/std_sudt.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/std_sudt.html",
    "transitions": [
     {
      "tag": "Σin ≥ Σout",
@@ -10019,8 +10019,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/std_sudt_meta.md",
-   "page": "https://retricsu.github.io/community-scripts/std_sudt_meta.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/std_sudt_meta.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/std_sudt_meta.html",
    "transitions": [
     {
      "tag": "0 → Meta",
@@ -10077,8 +10077,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/sudt.md",
-   "page": "https://retricsu.github.io/community-scripts/sudt.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/sudt.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/sudt.html",
    "transitions": [
     {
      "tag": "0 → N",
@@ -10204,8 +10204,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/time_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/time_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/time_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/time_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -10314,8 +10314,8 @@
     "nervos",
     "p-proxy-locks"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/type_burn_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/type_burn_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/type_burn_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/type_burn_lock.html",
    "transitions": [
     {
      "tag": "A",
@@ -10423,8 +10423,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/type_id.md",
-   "page": "https://retricsu.github.io/community-scripts/type_id.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/type_id.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/type_id.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -10511,8 +10511,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/unipass.md",
-   "page": "https://retricsu.github.io/community-scripts/unipass.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/unipass.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/unipass.html",
    "transitions": [
     {
      "tag": "?",
@@ -10688,8 +10688,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/unique_type.md",
-   "page": "https://retricsu.github.io/community-scripts/unique_type.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/unique_type.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/unique_type.html",
    "transitions": [
     {
      "tag": "A",
@@ -10818,8 +10818,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/usdi.md",
-   "page": "https://retricsu.github.io/community-scripts/usdi.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/usdi.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/usdi.html",
    "transitions": [
     {
      "tag": "0 → N",
@@ -10957,8 +10957,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/utxoswap_intent_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/utxoswap_intent_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/utxoswap_intent_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/utxoswap_intent_lock.html",
    "transitions": [
     {
      "tag": "?",
@@ -11070,8 +11070,8 @@
     "no-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/utxoswap_proxy_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/utxoswap_proxy_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/utxoswap_proxy_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/utxoswap_proxy_lock.html",
    "transitions": [
     {
      "tag": "?",
@@ -11183,8 +11183,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/xudt.md",
-   "page": "https://retricsu.github.io/community-scripts/xudt.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/xudt.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/xudt.html",
    "transitions": [
     {
      "tag": "0 → N",
@@ -11335,8 +11335,8 @@
     "open-source",
     "nervos"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/zero_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/zero_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/zero_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/zero_lock.html",
    "transitions": [
     {
      "tag": "0 → 1",
@@ -11391,8 +11391,8 @@
     "open-source",
     "community"
    ],
-   "doc": "https://retricsu.github.io/community-scripts/zk_lock.md",
-   "page": "https://retricsu.github.io/community-scripts/zk_lock.html",
+   "doc": "https://ckb-devrel.github.io/community-scripts/zk_lock.md",
+   "page": "https://ckb-devrel.github.io/community-scripts/zk_lock.html",
    "transitions": [
     {
      "tag": "0 → 1",

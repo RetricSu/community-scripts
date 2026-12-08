@@ -3,7 +3,7 @@
 > No public source found, unconfirmed with maintainer　·　mainnet 0x7ef6…56f7 (type) · testnet 0x30e2…b593 (type)
 
 - id: `utxoswap_proxy_lock` · lock script · networks: mainnet, testnet · tags: defi, no-source, community
-- links: page https://retricsu.github.io/community-scripts/utxoswap_proxy_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/utxoswap_proxy_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: no public source
 - binary vs source: no public source — No public source found, unconfirmed with maintainer
 - on-chain data checked: 2026-11-06

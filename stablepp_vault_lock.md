@@ -3,7 +3,7 @@
 > No public source found, unconfirmed with maintainer　·　mainnet 0xff35…2e67 (type) · mainnet 0x4ed6…8675 (type)
 
 - id: `stablepp_vault_lock` · lock script · networks: mainnet · tags: defi, no-source, community
-- links: page https://retricsu.github.io/community-scripts/stablepp_vault_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/stablepp_vault_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: no public source
 - binary vs source: no public source — No public source found, unconfirmed with maintainer
 - on-chain data checked: 2026-11-06

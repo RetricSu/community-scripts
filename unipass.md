@@ -3,7 +3,7 @@
 > No public source found, unconfirmed with maintainer　·　mainnet 0xd01f…b60a (type) · testnet 0x3e1e…a783 (type) · mainnet 0x614d…09b3 (type) · testnet 0x124a…2be6 (type)
 
 - id: `unipass` · lock script · networks: mainnet, testnet · tags: identity, no-source, community
-- links: page https://retricsu.github.io/community-scripts/unipass.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/unipass.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: no public source
 - binary vs source: no public source — No public source found, unconfirmed with maintainer
 - on-chain data checked: 2026-11-06

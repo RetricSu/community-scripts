@@ -3,7 +3,7 @@
 > Source: ckb-system-scripts / c/secp256k1_blake160_sighash_all.c + c/common.h　·　code_hash 0x9bd7…cce8, hash_type type (RFC 0024)
 
 - id: `secp256k1_blake160` · lock script · networks: mainnet, testnet · tags: system, identity, open-source, nervos
-- links: page https://retricsu.github.io/community-scripts/secp256k1_blake160.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/secp256k1_blake160.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/ckb-system-scripts@72eb92fc](https://github.com/nervosnetwork/ckb-system-scripts/tree/72eb92fca090700dcb398cd8cad8fbd8bad40355) · [c/secp256k1_blake160_sighash_all.c](https://github.com/nervosnetwork/ckb-system-scripts/blob/72eb92fca090700dcb398cd8cad8fbd8bad40355/c/secp256k1_blake160_sighash_all.c) · [c/common.h](https://github.com/nervosnetwork/ckb-system-scripts/blob/72eb92fca090700dcb398cd8cad8fbd8bad40355/c/common.h) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

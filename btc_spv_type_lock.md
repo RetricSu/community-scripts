@@ -3,7 +3,7 @@
 > Source: ckb-cell/ckb-bitcoin-spv-contracts @f3e3ba8 (tag btc-mainnet-v0.1.0) contracts/ckb-bitcoin-spv-type-lock + ckb-bitcoin-spv verifier @a3c43fd　·　mainnet 0xa76e…741d (type)
 
 - id: `btc_spv_type_lock` · type script · networks: mainnet · tags: btc, open-source, cryptape, p-rgbpp
-- links: page https://retricsu.github.io/community-scripts/btc_spv_type_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/btc_spv_type_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [ckb-cell/ckb-bitcoin-spv-contracts@f3e3ba84](https://github.com/ckb-cell/ckb-bitcoin-spv-contracts/tree/f3e3ba846c1de580ae7f0720cbb64df13036b80a) · [contracts/ckb-bitcoin-spv-type-lock/src](https://github.com/ckb-cell/ckb-bitcoin-spv-contracts/blob/f3e3ba846c1de580ae7f0720cbb64df13036b80a/contracts/ckb-bitcoin-spv-type-lock/src) · [checksums.txt](https://github.com/ckb-cell/ckb-bitcoin-spv-contracts/blob/f3e3ba846c1de580ae7f0720cbb64df13036b80a/checksums.txt) (tag btc-mainnet-v0.1.0 (= origin/production). sha256 of the mainnet code cell data 481b173ca6d264c4c447210fae466ef4a2f9d7a78f5d6fd07dda4d61cf1bf34c equals checksums.txt here (checksums are sha256, so check-deployments cannot match them; binary status set by hand). Verifier types: ckb-cell/ckb-bitcoin-spv @a3c43fd)
 - binary vs source: verified (deployed binary matches the source) — verified by hand via sha256 checksums.txt (check-deployments compares blake2b only and would rewrite this as unverified)
 - on-chain data checked: 2026-11-06

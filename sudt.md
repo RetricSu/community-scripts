@@ -3,7 +3,7 @@
 > Source: RFC 0025 Simple UDT · implementation ckb-production-scripts/c/simple_udt.c@e570c11 · Lina code_hash 0x5e7a…cfd5, hash_type type
 
 - id: `sudt` · type script · networks: mainnet, testnet · tags: token, open-source, nervos
-- links: page https://retricsu.github.io/community-scripts/sudt.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/sudt.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/ckb-production-scripts@e570c11a](https://github.com/nervosnetwork/ckb-production-scripts/tree/e570c11aff3eca12a47237c21598429088c610d5) · [c/simple_udt.c](https://github.com/nervosnetwork/ckb-production-scripts/blob/e570c11aff3eca12a47237c21598429088c610d5/c/simple_udt.c) (pinned in the plugin header)
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

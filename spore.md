@@ -3,7 +3,7 @@
 > Source: sporeprotocol/spore-contract / contracts/spore/src/entry.rs + lib/utils + lib/errors　·　mainnet 0x4a4d…b9f5 (data1) / testnet v2 0x685a…0a0d, v1 0xbbad…3494 (data1) (spore-sdk)
 
 - id: `spore` · type script · networks: mainnet, testnet · tags: nft, open-source, community, p-spore
-- links: page https://retricsu.github.io/community-scripts/spore.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/spore.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [sporeprotocol/spore-contract@9a6010e4](https://github.com/sporeprotocol/spore-contract/tree/9a6010e43ffd09ac9e6fe7ee389cc915e3e4f999) · [contracts/spore/src/entry.rs](https://github.com/sporeprotocol/spore-contract/blob/9a6010e43ffd09ac9e6fe7ee389cc915e3e4f999/contracts/spore/src/entry.rs) · [lib/utils](https://github.com/sporeprotocol/spore-contract/blob/9a6010e43ffd09ac9e6fe7ee389cc915e3e4f999/lib/utils) · [lib/errors/src/error.rs](https://github.com/sporeprotocol/spore-contract/blob/9a6010e43ffd09ac9e6fe7ee389cc915e3e4f999/lib/errors/src/error.rs) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

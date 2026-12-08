@@ -3,7 +3,7 @@
 > No public source found, unconfirmed with maintainer　·　mainnet 0x90ca…9ac7 (type) · testnet 0x9302…8075 (type)
 
 - id: `cota_registry` · type script · networks: mainnet, testnet · tags: nft, no-source, community
-- links: page https://retricsu.github.io/community-scripts/cota_registry.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/cota_registry.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: no public source
 - binary vs source: no public source — No public source found, unconfirmed with maintainer
 - on-chain data checked: 2026-11-06

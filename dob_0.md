@@ -1,7 +1,7 @@
 # dob_0
 
 - id: `dob_0` · undefined script · networks: mainnet, testnet · tags: nft, open-source, community, p-spore
-- links: all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [sporeprotocol/spore-dob-0@a592680c](https://github.com/sporeprotocol/spore-dob-0/tree/a592680c9a507a014ebf505075cbef0b21382799) · [src/main.rs](https://github.com/sporeprotocol/spore-dob-0/blob/a592680c9a507a014ebf505075cbef0b21382799/src/main.rs) (default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified)
 - binary vs source: unverified (deployed binary not matched to the source) — deployment provenance confirmed against the repo's own deployment records (migration/mainnet/2024-06-24-124552.json; migration/testnet/2024-06-12-094426.json); no committed binary or checksum at the recorded commit, so the build itself is not verified (reproducible build not attempted)
 - on-chain data checked: 2026-11-24

@@ -3,7 +3,7 @@
 > Source: web5fans/did-ckb / contracts/did-ckb-ts/src/entry.rs　·　mainnet 0x4a06…984a / testnet 0x5101…c7c5 (type)
 
 - id: `did_ckb` · type script · networks: mainnet, testnet · tags: identity, open-source, community
-- links: page https://retricsu.github.io/community-scripts/did_ckb.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/did_ckb.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [web5fans/did-ckb@f37c14af](https://github.com/web5fans/did-ckb/tree/f37c14afeaeb4162e7c66ac336372eb81474c39d) · [contracts/did-ckb-ts/src](https://github.com/web5fans/did-ckb/blob/f37c14afeaeb4162e7c66ac336372eb81474c39d/contracts/did-ckb-ts/src) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — hash appears in the repo only as a deployment record or doc, which does not prove the recorded commit builds this binary (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

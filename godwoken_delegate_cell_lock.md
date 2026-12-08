@@ -3,7 +3,7 @@
 > Source: godwokenrises/godwoken @c2b1f85 / gwos/contracts/delegate-cell-lock/src/entry.rs　·　no official deployment found
 
 - id: `godwoken_delegate_cell_lock` · lock script · no on-chain deployment · tags: layer2, open-source, nervos, p-godwoken
-- links: page https://retricsu.github.io/community-scripts/godwoken_delegate_cell_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/godwoken_delegate_cell_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [godwokenrises/godwoken@c2b1f850](https://github.com/godwokenrises/godwoken/tree/c2b1f8501de16ef93a4d659f384041bcb1f7bd92) · [gwos/contracts/delegate-cell-lock/src](https://github.com/godwokenrises/godwoken/blob/c2b1f8501de16ef93a4d659f384041bcb1f7bd92/gwos/contracts/delegate-cell-lock/src) (exact commit read (default-branch HEAD, 2024-01-12). Deployment constants from godwokenrises/godwoken-info @8ce6390133ddfffe9d40d51b7be191418b54958c (mainnet_v1, testnet_v1_1 scripts-deploy-result.json).)
 - binary vs source: unverified (deployed binary not matched to the source) — no deployment resolved on chain
 - on-chain data checked: 2026-10-21

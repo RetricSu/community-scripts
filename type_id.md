@@ -3,7 +3,7 @@
 > Source: nervosnetwork/ckb / script/src/type_id.rs (built into the node, not a RISC-V binary)　·　code_hash 0x0000…545950455f4944 ("TYPE_ID"), hash_type type, same on both networks
 
 - id: `type_id` · type script · networks: mainnet, testnet · tags: system, open-source, nervos
-- links: page https://retricsu.github.io/community-scripts/type_id.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/type_id.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/ckb@426736a4](https://github.com/nervosnetwork/ckb/tree/426736a4816e4cda0dfa4ebdf7ba3b4f46e3ecb9) · [script/src/type_id.rs](https://github.com/nervosnetwork/ckb/blob/426736a4816e4cda0dfa4ebdf7ba3b4f46e3ecb9/script/src/type_id.rs) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: built into CKB — no code cell (built into CKB)
 - on-chain data checked: 2026-10-20

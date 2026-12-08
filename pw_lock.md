@@ -3,7 +3,7 @@
 > Source: lay2dev/pw-lock / c/secp256k1_keccak256_sighash_all_acpl.c (deployed build assumed to be acpl, unverified)　·　mainnet 0xbf43…febc / testnet 0x58c5…5a63, hash_type type (ccc)
 
 - id: `pw_lock` · lock script · networks: mainnet, testnet · tags: identity, open-source, community
-- links: page https://retricsu.github.io/community-scripts/pw_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/pw_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [lay2dev/pw-lock@9445db0a](https://github.com/lay2dev/pw-lock/tree/9445db0aece263df76255d84c55c3b538b188435) · [c/secp256k1_keccak256_sighash_all_acpl.c](https://github.com/lay2dev/pw-lock/blob/9445db0aece263df76255d84c55c3b538b188435/c/secp256k1_keccak256_sighash_all_acpl.c) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded); mainnet type_id code cell upgraded 2026-11 (data hash 0x48e13371…); lay2dev/pw-lock HEAD still identical to recorded commit — which source/release built the new binary is unknown)
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-11-09

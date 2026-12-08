@@ -3,7 +3,7 @@
 > Source: nervosnetwork/omnilock / c/omni_lock.c + ckb_identity.h　·　mainnet 0x9b81…6f26 / testnet 0xf329…52cb, hash_type type (RFC 0042)
 
 - id: `omnilock` · lock script · networks: mainnet, testnet · tags: identity, open-source, nervos
-- links: page https://retricsu.github.io/community-scripts/omnilock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/omnilock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/omnilock@280dd97a](https://github.com/nervosnetwork/omnilock/tree/280dd97ac0930ea1ed766a18d49478229347c832) · [c/omni_lock.c](https://github.com/nervosnetwork/omnilock/blob/280dd97ac0930ea1ed766a18d49478229347c832/c/omni_lock.c) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-11-24

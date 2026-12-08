@@ -3,7 +3,7 @@
 > Source: nervosnetwork/nostr-binding / contracts/nostr-lock/src　·　mainnet 0x641a…4c68 / testnet 0x6ae5…91d5, hash_type type (ccc)
 
 - id: `nostr_lock` · lock script · networks: mainnet, testnet · tags: identity, open-source, nervos
-- links: page https://retricsu.github.io/community-scripts/nostr_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/nostr_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/nostr-binding@eef134e0](https://github.com/nervosnetwork/nostr-binding/tree/eef134e0a09dd07ccc367eb4eca84c1a5a73fb8b) · [contracts/nostr-lock/src](https://github.com/nervosnetwork/nostr-binding/blob/eef134e0a09dd07ccc367eb4eca84c1a5a73fb8b/contracts/nostr-lock/src) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — hash appears in the repo only as a deployment record or doc, which does not prove the recorded commit builds this binary (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

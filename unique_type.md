@@ -3,7 +3,7 @@
 > Source: utxostack/unique-cell / contracts/unique-type/src/entry.rs　·　mainnet 0x2c8c…c628 (data1) / testnet 0x8e34…df8b (type)
 
 - id: `unique_type` · type script · networks: mainnet, testnet · tags: token, btc, open-source, community
-- links: page https://retricsu.github.io/community-scripts/unique_type.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/unique_type.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [utxostack/unique-cell@beabe978](https://github.com/utxostack/unique-cell/tree/beabe978910be29e89930e2ab75f43bd8daf47de) · [contracts/unique-type/src/entry.rs](https://github.com/utxostack/unique-cell/blob/beabe978910be29e89930e2ab75f43bd8daf47de/contracts/unique-type/src/entry.rs) (default-branch HEAD recorded at backfill 2026-10-21; spec/plugin were written from the default branch shortly before (exact read commit not recorded))
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-10-20

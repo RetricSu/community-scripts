@@ -3,7 +3,7 @@
 > Source: nervosnetwork/fiber-scripts / contracts/funding-lock/src/main.rs　·　deployments: nervosnetwork/fiber config/mainnet|testnet/config.yml　·　mainnet 0xe45b…f4f1 / testnet 0x6c67…6d7c (type)
 
 - id: `fiber_funding_lock` · lock script · networks: mainnet, testnet · tags: channel, open-source, nervos, p-fiber
-- links: page https://retricsu.github.io/community-scripts/fiber_funding_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/fiber_funding_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [nervosnetwork/fiber-scripts@6bfcebfb](https://github.com/nervosnetwork/fiber-scripts/tree/6bfcebfb62f2eee2af2cec881eaa795595268c58) · [contracts/funding-lock/src/main.rs](https://github.com/nervosnetwork/fiber-scripts/blob/6bfcebfb62f2eee2af2cec881eaa795595268c58/contracts/funding-lock/src/main.rs) (same fiber-scripts HEAD as commitment-lock; funding-lock source and data hash unchanged)
 - binary vs source: unverified (deployed binary not matched to the source) — hash appears in the repo only as a deployment record or doc, which does not prove the recorded commit builds this binary (reproducible build not attempted)
 - on-chain data checked: 2026-11-09

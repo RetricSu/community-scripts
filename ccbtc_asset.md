@@ -3,7 +3,7 @@
 > No public source found, unconfirmed with maintainer　·　mainnet 0x092c…5ae3 (type)
 
 - id: `ccbtc_asset` · type script · networks: mainnet · tags: token, btc, no-source, community
-- links: page https://retricsu.github.io/community-scripts/ccbtc_asset.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/ccbtc_asset.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: no public source
 - binary vs source: no public source — No public source found, unconfirmed with maintainer
 - on-chain data checked: 2026-11-06

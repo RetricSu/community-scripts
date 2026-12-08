@@ -3,7 +3,7 @@
 > Source: LusoCryptoLabs/cells-contracts @34dad3c / contracts/account-lock/src/main.rs　·　mainnet 0x9f0f…71ab / testnet 0xede6…4afd (type, cellula-sdk)
 
 - id: `cells_account_lock` · lock script · networks: mainnet, testnet · tags: identity, open-source, community, p-cells
-- links: page https://retricsu.github.io/community-scripts/cells_account_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/cells_account_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [LusoCryptoLabs/cells-contracts@6d29dab2](https://github.com/LusoCryptoLabs/cells-contracts/tree/6d29dab2770fa0980e13b9cbeefff0c844ef4101) · [contracts/account-lock/src/main.rs](https://github.com/LusoCryptoLabs/cells-contracts/blob/6d29dab2770fa0980e13b9cbeefff0c844ef4101/contracts/account-lock/src/main.rs) (commit read after #5 plain-payment fix (2026-11-06 mainnet upgrade); docs/TRUST.md hashes)
 - binary vs source: unverified (deployed binary not matched to the source) — hash appears in the repo only as a deployment record or doc, which does not prove the recorded commit builds this binary (reproducible build not attempted)
 - on-chain data checked: 2026-11-09

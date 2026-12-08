@@ -3,7 +3,7 @@
 > Source: NexisDao/NexisDao-core @1447fed contracts/type_lock/src/entry.rs　·　mainnet 0x8baa…74de (data)
 
 - id: `nexisdao_type_lock` · lock script · networks: mainnet · tags: defi, open-source, community
-- links: page https://retricsu.github.io/community-scripts/nexisdao_type_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/nexisdao_type_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [NexisDao/NexisDao-core@1447fed9](https://github.com/NexisDao/NexisDao-core/tree/1447fed98e74935394e877c9a78a368ae3e6dbd5) · [contracts/type_lock/src/entry.rs](https://github.com/NexisDao/NexisDao-core/blob/1447fed98e74935394e877c9a78a368ae3e6dbd5/contracts/type_lock/src/entry.rs) · [contracts/type_lock/src/error.rs](https://github.com/NexisDao/NexisDao-core/blob/1447fed98e74935394e877c9a78a368ae3e6dbd5/contracts/type_lock/src/error.rs) (default-branch HEAD read 2026-11-06 (the repo has a single commit); code hash from dckb-rescuer/v1-core README)
 - binary vs source: unverified (deployed binary not matched to the source) — no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)
 - on-chain data checked: 2026-11-06

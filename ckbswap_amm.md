@@ -3,7 +3,7 @@
 > Source: ckbswap/contracts @b7cd845 contracts/swap/src/main.rs, crates/protocol/src/lib.rs　·　one binary, three roles (args[0])　·　no deployment published
 
 - id: `ckbswap_amm` · type script · no on-chain deployment · tags: token, defi, open-source, community
-- links: page https://retricsu.github.io/community-scripts/ckbswap_amm.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/ckbswap_amm.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [ckbswap/contracts@b7cd8458](https://github.com/ckbswap/contracts/tree/b7cd8458a798b4386c1b401ce7dd10333a728443) · [contracts/swap/src/main.rs](https://github.com/ckbswap/contracts/blob/b7cd8458a798b4386c1b401ce7dd10333a728443/contracts/swap/src/main.rs) · [crates/protocol/src/lib.rs](https://github.com/ckbswap/contracts/blob/b7cd8458a798b4386c1b401ce7dd10333a728443/crates/protocol/src/lib.rs) · [README.md](https://github.com/ckbswap/contracts/blob/b7cd8458a798b4386c1b401ce7dd10333a728443/README.md) (commit read when writing this spec (default-branch HEAD, 2026-10-27). The repository publishes no deployment (README: no deployment configuration, transaction builder or CKB-VM integration tests), so there is no on-chain code_hash and no test tx.)
 - binary vs source: unverified (deployed binary not matched to the source) — no deployment resolved on chain
 - on-chain data checked: 2026-11-12

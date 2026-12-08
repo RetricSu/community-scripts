@@ -3,7 +3,7 @@
 > Source: xcshuan/cobuild-otx-contracts @f18eeaf contracts/cobuild-otx-lock/src, crates/cobuild-core/src, crates/cobuild-types/schemas　·　no official deployment (reference implementation; fixtures use data2)
 
 - id: `cobuild_otx_lock` · lock script · no on-chain deployment · tags: identity, open-source, community
-- links: page https://retricsu.github.io/community-scripts/cobuild_otx_lock.html · all contracts + tx decoder https://retricsu.github.io/community-scripts/llms.txt · JSON https://retricsu.github.io/community-scripts/contracts.json
+- links: page https://ckb-devrel.github.io/community-scripts/cobuild_otx_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [xcshuan/cobuild-otx-contracts@f18eeaf2](https://github.com/xcshuan/cobuild-otx-contracts/tree/f18eeaf22f29820ecd9a089481ab45b78b2b7454) · [contracts/cobuild-otx-lock/src](https://github.com/xcshuan/cobuild-otx-contracts/blob/f18eeaf22f29820ecd9a089481ab45b78b2b7454/contracts/cobuild-otx-lock/src) · [crates/cobuild-core/src](https://github.com/xcshuan/cobuild-otx-contracts/blob/f18eeaf22f29820ecd9a089481ab45b78b2b7454/crates/cobuild-core/src) · [crates/cobuild-types/schemas](https://github.com/xcshuan/cobuild-otx-contracts/blob/f18eeaf22f29820ecd9a089481ab45b78b2b7454/crates/cobuild-types/schemas) (commit read when writing this spec (default-branch HEAD 2026-06-24). No deployment published in the repo; no code_hash, so deployments are empty.)
 - binary vs source: unverified (deployed binary not matched to the source) — no deployment resolved on chain
 - on-chain data checked: 2026-11-12
