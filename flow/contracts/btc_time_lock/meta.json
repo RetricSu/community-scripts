@@ -20,7 +20,7 @@
       "status": "unverified",
       "per": [
         {
-          "data_hash": "0xfac2c0484baf71419420c6abcbd4a54c4f6061eb34fe703e8f254dbeb0439699",
+          "data_hash": "0xacf2601837ce5f47b1c465e5d3326b0f6c09c30d9213f45490fc1868ecf2decc",
           "evidence": [],
           "matches_commit": false
         },
@@ -30,7 +30,7 @@
           "matches_commit": false
         }
       ],
-      "note": "no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)"
+      "note": "no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted); mainnet and BTC-testnet3 code cells were upgraded in place on 2026-11-25 / 2026-11-23 (UTC+8) to the binary published by RGBPlusPlus/rgbpp (fork of utxostack/rgbpp) CI artifact contract-binaries-0c30420, whose manifest lists this ckb_data_hash; the BTC-signet testnet deployment was not upgraded"
     }
   },
   "deployments": [
@@ -42,22 +42,22 @@
       "cell_dep": {
         "out_point": {
           "index": "0x0",
-          "tx_hash": "0x3d1c26b966504b09253ad84173bf3baa7b8135c5ff520c32cf70b631c1d08b9b"
+          "tx_hash": "0x8b0458225443dcbdb1329f742ba7f7d4cef19ba073235bb59422aa4a808eec18"
         },
         "dep_type": "code"
       },
       "code_cell": {
         "index": "0x0",
-        "tx_hash": "0x3d1c26b966504b09253ad84173bf3baa7b8135c5ff520c32cf70b631c1d08b9b"
+        "tx_hash": "0x8b0458225443dcbdb1329f742ba7f7d4cef19ba073235bb59422aa4a808eec18"
       },
       "type_script": {
         "args": "0x44b8253ae18e913a2845b0d548eaf6b3ba1099ed26835888932a754194028a8a",
         "code_hash": "0x00000000000000000000000000000000000000000000000000545950455f4944",
         "hash_type": "type"
       },
-      "data_hash": "0xfac2c0484baf71419420c6abcbd4a54c4f6061eb34fe703e8f254dbeb0439699",
-      "deploy_tx": "0x3d1c26b966504b09253ad84173bf3baa7b8135c5ff520c32cf70b631c1d08b9b",
-      "deploy_block": 17659452
+      "data_hash": "0xacf2601837ce5f47b1c465e5d3326b0f6c09c30d9213f45490fc1868ecf2decc",
+      "deploy_tx": "0x8b0458225443dcbdb1329f742ba7f7d4cef19ba073235bb59422aa4a808eec18",
+      "deploy_block": 21102256
     },
     {
       "network": "testnet",
@@ -67,22 +67,22 @@
       "cell_dep": {
         "out_point": {
           "index": "0x0",
-          "tx_hash": "0x8fb747ff0416a43e135c583b028f98c7b81d3770551b196eb7ba1062dd9acc94"
+          "tx_hash": "0x4c910ae05c6d5255d17732fe370218af1bbeb5adf9aa2242b61bae791dc4cdc1"
         },
         "dep_type": "code"
       },
       "code_cell": {
         "index": "0x0",
-        "tx_hash": "0x8fb747ff0416a43e135c583b028f98c7b81d3770551b196eb7ba1062dd9acc94"
+        "tx_hash": "0x4c910ae05c6d5255d17732fe370218af1bbeb5adf9aa2242b61bae791dc4cdc1"
       },
       "type_script": {
         "args": "0xc9828585e6dd2afacb9e6e8ca7deb0975121aabee5c7983178a45509ffaec984",
         "code_hash": "0x00000000000000000000000000000000000000000000000000545950455f4944",
         "hash_type": "type"
       },
-      "data_hash": "0xd3db94edf2a2d040fb4f0fc93f21e721ef181719717384598c536fd1cfc3ad58",
-      "deploy_tx": "0x8fb747ff0416a43e135c583b028f98c7b81d3770551b196eb7ba1062dd9acc94",
-      "deploy_block": 18311895
+      "data_hash": "0xacf2601837ce5f47b1c465e5d3326b0f6c09c30d9213f45490fc1868ecf2decc",
+      "deploy_tx": "0x4c910ae05c6d5255d17732fe370218af1bbeb5adf9aa2242b61bae791dc4cdc1",
+      "deploy_block": 23154223
     },
     {
       "network": "testnet",
@@ -110,5 +110,5 @@
       "deploy_block": 13560123
     }
   ],
-  "checked_at": "2026-10-20"
+  "checked_at": "2026-12-08"
 }
