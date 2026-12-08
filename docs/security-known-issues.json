@@ -29,6 +29,13 @@
       "recordedAt": "2026-11-24T00:00:00Z",
       "expiresAt": "2027-02-24T00:00:00Z",
       "recordedBy": "retric (via ctx agent)"
+    },
+    {
+      "fingerprint": "rfcs-nervos:testnet:omnilock:liveness:CELLDEP_DEAD:0x3d4296df1bd2cc2bd3f483f61ab7ebeac462a2f336f2b944168fe6ba5d81c014:0x0",
+      "note": "rfcs-nervos (RFC-0042) still lists the retired testnet (Pudge) Omnilock deployment cell 0x3d4296df…:0 as a cellDep. The upstream fix is nervosnetwork/rfcs#458 (RFC-0042: update Pudge Omnilock deployment OutPoint), opened 2026-11-11 and awaiting review/merge. Temporary suppression of the daily P1 alert while waiting on the RFC merge; remove this entry once rfcs#458 is merged.",
+      "recordedAt": "2026-12-08T00:00:00Z",
+      "expiresAt": "2027-01-05T00:00:00Z",
+      "recordedBy": "retric (via ctx agent)"
     }
   ]
 }
