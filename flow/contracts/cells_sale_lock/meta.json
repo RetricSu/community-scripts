@@ -27,12 +27,12 @@
           "matches_commit": false
         },
         {
-          "data_hash": "0xa5c166bb3a317d49afa4b3bb1efb9ce34cea2b080b3dc27fbf698e2ca0d5ee69",
+          "data_hash": "0x9fc260f57a8da3cd4a593d4b3df6740e9661cf58f3f9cd4ec3f932790f86561a",
           "evidence": [],
           "matches_commit": false
         }
       ],
-      "note": "no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted); mainnet data hash matches docs/TRUST.md at recorded commit (script does not treat TRUST.md as checksum evidence); testnet hash also upgraded on-chain (TRUST.md testnet table may lag)"
+      "note": "no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted); mainnet data hash matches docs/TRUST.md at recorded commit (script does not treat TRUST.md as checksum evidence); testnet account-cell-type and sale-lock were upgraded in place again on 2026-11-27/28/29 (UTC+8); cellula-sdk 0.3.22 names the 2026-11-29 code cells, and testnet now writes AccountData layout 4 (owner/manager as whole lock hashes), which this page's v3-only decoder does not parse; the public cells-contracts source is unchanged since 6d29dab"
     }
   },
   "deployments": [
@@ -69,23 +69,23 @@
       "cell_dep": {
         "out_point": {
           "index": "0x0",
-          "tx_hash": "0x279ab20ee45be9a58be6cb5cfecfc16d368ca03b62e6f115f48a55e0bb161e40"
+          "tx_hash": "0x912da7b9e3deae2c4132e28a665b1631746ce90e73da36bfa5c01d8a91a1e021"
         },
         "dep_type": "code"
       },
       "code_cell": {
         "index": "0x0",
-        "tx_hash": "0x279ab20ee45be9a58be6cb5cfecfc16d368ca03b62e6f115f48a55e0bb161e40"
+        "tx_hash": "0x912da7b9e3deae2c4132e28a665b1631746ce90e73da36bfa5c01d8a91a1e021"
       },
       "type_script": {
         "args": "0xd02a9ec3afff1b51bcb54e46ff7f79a7a587bb69e5ecf2bc1454c842ea749585",
         "code_hash": "0x00000000000000000000000000000000000000000000000000545950455f4944",
         "hash_type": "type"
       },
-      "data_hash": "0xa5c166bb3a317d49afa4b3bb1efb9ce34cea2b080b3dc27fbf698e2ca0d5ee69",
-      "deploy_tx": "0x279ab20ee45be9a58be6cb5cfecfc16d368ca03b62e6f115f48a55e0bb161e40",
-      "deploy_block": 22975820
+      "data_hash": "0x9fc260f57a8da3cd4a593d4b3df6740e9661cf58f3f9cd4ec3f932790f86561a",
+      "deploy_tx": "0x912da7b9e3deae2c4132e28a665b1631746ce90e73da36bfa5c01d8a91a1e021",
+      "deploy_block": 23213537
     }
   ],
-  "checked_at": "2026-11-09"
+  "checked_at": "2026-12-08"
 }

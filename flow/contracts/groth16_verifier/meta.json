@@ -28,6 +28,28 @@
         }
       ],
       "note": "no binary or checksum at the recorded commit matched the deployed data hash (reproducible build not attempted)"
+    },
+    "upstream_review": {
+      "repo": "https://github.com/CECILIA-MULANDI/groth16-ckb",
+      "base_commit": "e969ad154ea2c00df57f68238ddfbcbc9ceb1419",
+      "commit": "06a6ba8db1704b2838306e753cbaeaa678743baf",
+      "paths": [
+        "script/crates/ckb-script/src/main.rs",
+        "script/crates/verifier-core/src/lib.rs",
+        "script/crates/wire-decode/src/lib.rs",
+        "script/crates/groth16-schema/src",
+        "schemas/groth16.mol"
+      ],
+      "disposition": "retain-deployed-version",
+      "reason": {
+        "zh": "上游 06a6ba8 把 verifier-core 的配对检查改为单次乘积（四个 Miller loop、一次 final exponentiation），并在累加 X 前显式检查解码后的公开输入个数；ckb-script、wire-decode、schema 未变。testnet 代码 cell 是 data1（不可原地升级），链上仍是 0x8e849c96…a75e:0，data hash 0xc884d0c2… 未变；没有证据表明 06a6ba8 已部署。保留记录的源码 pin 与部署；本页解码器本就不检查配对（NOT_CHECKED）。",
+        "en": "Upstream 06a6ba8 rewrites the verifier-core pairing check as a single product (four Miller loops, one final exponentiation) and adds an explicit decoded public-input-count check before accumulating X; ckb-script, wire-decode and the schema are unchanged. The testnet code cell is data1 (not upgradable in place) and is still 0x8e849c96…a75e:0 with data hash 0xc884d0c2… unchanged; nothing shows 06a6ba8 was deployed. Retain the recorded source pin and deployment; this page's decoder does not check the pairing (NOT_CHECKED)."
+      },
+      "evidence": [
+        "https://github.com/CECILIA-MULANDI/groth16-ckb/commit/06a6ba8db1704b2838306e753cbaeaa678743baf",
+        "https://github.com/CECILIA-MULANDI/groth16-ckb/compare/e969ad154ea2c00df57f68238ddfbcbc9ceb1419...06a6ba8db1704b2838306e753cbaeaa678743baf"
+      ],
+      "reviewed_at": "2026-12-08"
     }
   },
   "deployments": [
