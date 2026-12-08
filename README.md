@@ -3,9 +3,9 @@
 The **single entry point** for core contracts in the CKB ecosystem: constraint-flow specs for 94 contracts + a pure-frontend transaction decoder + an AI-readable knowledge base,
 plus an **on-chain tamper-proofing and upgrade monitoring & alerting system** covering 24 core contracts.
 
-> 🔗 **Live portal: <https://retricsu.github.io/community-scripts/>** (gp's original frontend: contract directory + tx decoder entry)
-> · [Tx decoder](https://retricsu.github.io/community-scripts/tx.html)
-> · [llms.txt (AI agent entry)](https://retricsu.github.io/community-scripts/llms.txt)
+> 🔗 **Live portal: <https://ckb-devrel.github.io/community-scripts/>** (gp's original frontend: contract directory + tx decoder entry)
+> · [Tx decoder](https://ckb-devrel.github.io/community-scripts/tx.html)
+> · [llms.txt (AI agent entry)](https://ckb-devrel.github.io/community-scripts/llms.txt)
 >
 > The portal is built and published automatically by CI (`.github/workflows/portal.yml`); it updates within minutes of any repo change.
 
@@ -87,14 +87,14 @@ pnpm run flow:meta --all --check   # CI drift check (read-only, no writes)
 Want your contract on the portal? Three ways:
 
 1. **One-shot add with an AI agent (recommended)** — send this to Cursor / Claude Code / Codex or any agent that can read code and run commands:
-   > Read <https://raw.githubusercontent.com/RetricSu/community-scripts/master/flow/skills/ckb-contract-flow/SKILL.md> and follow its steps to generate the contract cell-flow HTML for <your contract repo URL>
+   > Read <https://raw.githubusercontent.com/ckb-devrel/community-scripts/master/flow/skills/ckb-contract-flow/SKILL.md> and follow its steps to generate the contract cell-flow HTML for <your contract repo URL>
 
    Optional: after installing the skill, just say "use ckb-contract-flow to generate the flow HTML for <repo>":
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/RetricSu/community-scripts/master/flow/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/ckb-devrel/community-scripts/master/flow/install.sh | sh
    ```
 2. **Manual** — `node flow/scripts/new-contract.js <id> --kind lock|type` generates the skeleton; fill it in following [`flow/docs/ADD_CONTRACT.md`](flow/docs/ADD_CONTRACT.md).
-3. **Just request it** — open an issue with the "New contract" template ([issue #new-contract](https://github.com/RetricSu/community-scripts/issues/new/choose)) and fill in the deployment info.
+3. **Just request it** — open an issue with the "New contract" template ([issue #new-contract](https://github.com/ckb-devrel/community-scripts/issues/new/choose)) and fill in the deployment info.
 
 When you open a PR, a **contract PR template checklist** is auto-loaded (source citations, spec `limits` checked line-by-line against `ERROR_*` in source, bilingual text, passing check commands, etc.) — just tick each item. Attribution (optional): add your GitHub username to `contributors` in `meta.json`.
 
