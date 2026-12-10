@@ -1,6 +1,6 @@
 {
  "generator": "https://github.com/ckb-devrel/community-scripts",
- "commit": "65c53f2f89fdef1199e2aabcce5055509f404dd8",
+ "commit": "00e0c6513646348e048da06aca7fbd3c567be3f9",
  "site": "https://ckb-devrel.github.io/community-scripts/",
  "llms": "https://ckb-devrel.github.io/community-scripts/llms.txt",
  "decoder": "https://ckb-devrel.github.io/community-scripts/decode-tx.js",
@@ -705,7 +705,7 @@
     },
     "commit_note": "default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified"
    },
-   "checked_at": "2026-12-08",
+   "checked_at": "2026-12-10",
    "contributors": [],
    "examples": []
   },
@@ -773,7 +773,7 @@
     },
     "commit_note": "default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified"
    },
-   "checked_at": "2026-12-08",
+   "checked_at": "2026-12-10",
    "contributors": [],
    "examples": []
   },
@@ -841,7 +841,7 @@
     },
     "commit_note": "default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified"
    },
-   "checked_at": "2026-12-08",
+   "checked_at": "2026-12-10",
    "contributors": [],
    "examples": []
   },
@@ -3478,7 +3478,7 @@
     },
     "commit_note": "default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified"
    },
-   "checked_at": "2026-12-08",
+   "checked_at": "2026-12-10",
    "contributors": [],
    "examples": []
   },
@@ -7673,7 +7673,7 @@
     },
     "commit_note": "default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified"
    },
-   "checked_at": "2026-12-08",
+   "checked_at": "2026-12-10",
    "contributors": [],
    "examples": []
   },
@@ -9030,8 +9030,8 @@
    ],
    "tags": [
     "lock",
-    "identity",
     "quantum",
+    "identity",
     "testnet",
     "open-source",
     "community"
@@ -9241,8 +9241,8 @@
    ],
    "tags": [
     "lock",
-    "identity",
     "quantum",
+    "identity",
     "mainnet",
     "testnet",
     "open-source",

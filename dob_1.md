@@ -4,7 +4,7 @@
 - links: all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [sporeprotocol/spore-dob-1@43ad12a2](https://github.com/sporeprotocol/spore-dob-1/tree/43ad12a24bdee2df9288d772097f6e0ab2fc22fb) · [src/main.rs](https://github.com/sporeprotocol/spore-dob-1/blob/43ad12a24bdee2df9288d772097f6e0ab2fc22fb/src/main.rs) (default-branch HEAD recorded at community-scripts merge; binary provenance not yet verified)
 - binary vs source: unverified (deployed binary not matched to the source) — deployment provenance confirmed against the repo's own deployment records (migration/mainnet/2024-07-15-142055.json; migration/testnet/2024-07-15-142016.json); no committed binary or checksum at the recorded commit, so the build itself is not verified (reproducible build not attempted)
-- on-chain data checked: 2026-12-08
+- on-chain data checked: 2026-12-10
 
 ## Deployments
 

@@ -2,7 +2,7 @@
 
 > Knowledge base of 94 CKB (Nervos) on-chain scripts for AI agents: where each one is deployed on mainnet and testnet (code_hash, hash_type, cell_dep), how to use it (args / cell data / witness byte layouts, the cell transitions it allows, every check it enforces with its error code), and a decoder that explains any transaction in terms of these scripts.
 
-Built from https://github.com/ckb-devrel/community-scripts at commit 65c53f2f89fdef1199e2aabcce5055509f404dd8. Everything linked below is plain Markdown or JSON; the bilingual (zh/en) HTML pages for people start at https://ckb-devrel.github.io/community-scripts/index.html.
+Built from https://github.com/ckb-devrel/community-scripts at commit 00e0c6513646348e048da06aca7fbd3c567be3f9. Everything linked below is plain Markdown or JSON; the bilingual (zh/en) HTML pages for people start at https://ckb-devrel.github.io/community-scripts/index.html.
 
 ## Decode a transaction
 
@@ -90,7 +90,7 @@ Only on mainnet, not on testnet: `btc_spv_type_lock`, `ccbtc_asset`, `ickb_logic
 | `rgbpp_lock` | RGB++ lock | lock | `0xbc6c568a1a0d0a09f6844dc9d74ddb4343c32143ff25f727c59edf4fb72d6936` | type | btc, RGB++ |
 | `secp256k1_blake160` | SECP256K1/blake160 | lock | `0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8` | type | system, identity |
 | `single_use_lock` | Single Use Lock | lock | `0x8290467a512e5b9a6b816469b0edabba1f4ac474e28ffdd604c2a7c76446bbaf` | data1 | proxy, ckb-proxy-locks |
-| `sphincs_lock` | Quantum-resistant SPHINCS+ Lock | lock | `0x302d35982f865ebcbedb9a9360e40530ed32adb8e10b42fbbe70d8312ff7cedf` | type | identity, quantum |
+| `sphincs_lock` | Quantum-resistant SPHINCS+ Lock | lock | `0x302d35982f865ebcbedb9a9360e40530ed32adb8e10b42fbbe70d8312ff7cedf` | type | quantum, identity |
 | `spore` | Spore | type | `0x4a4dce1df3dffff7f8b2cd7dff7303df3b6150c9788cb75dcf6747247132b9f5` | data1 | nft, Spore |
 | `spore` | Spore | type | `0xcfba73b58b6f30e70caed8a999748781b164ef9a1e218424a6fb55ebf641cb33` | type | nft, Spore |
 | `stablepp_asset` | Stable++ Asset | type | `0x26a33e0815888a4a0614a0b7d09fa951e0993ff21e55905510104a0b1312032b` | type | token, defi |
@@ -186,9 +186,9 @@ Only on testnet, not on mainnet: `ccc_btc_lock`, `ccc_eth_lock`, `ccc_sol_lock`,
 | `rgbpp_lock` | RGB++ lock | lock | `0xd07598deec7ce7b5665310386b4abd06a6d48843e953c5cc2112ad0d5a220364` | type | btc, RGB++ |
 | `secp256k1_blake160` | SECP256K1/blake160 | lock | `0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8` | type | system, identity |
 | `session_lock` | Session lock (session keys) | lock | `0xab419466529ea479590d4be7b23580ce2ddc640ba902735c9ad9a22dc64c08ce` | data2 | identity |
-| `shrincs_lock` | SHRINCS post-quantum lock | lock | `0x387496fafe46562bb3bb2fa4446f1fc1054ba2f1b4df229a88056d5422a196ac` | type | identity, quantum |
+| `shrincs_lock` | SHRINCS post-quantum lock | lock | `0x387496fafe46562bb3bb2fa4446f1fc1054ba2f1b4df229a88056d5422a196ac` | type | quantum, identity |
 | `single_use_lock` | Single Use Lock | lock | `0x8290467a512e5b9a6b816469b0edabba1f4ac474e28ffdd604c2a7c76446bbaf` | data1 | proxy, ckb-proxy-locks |
-| `sphincs_lock` | Quantum-resistant SPHINCS+ Lock | lock | `0x147ecbb5c5127d982ee1362d2c2bb4267803da2eb006d150e88af6caaa0a7eaf` | data1 | identity, quantum |
+| `sphincs_lock` | Quantum-resistant SPHINCS+ Lock | lock | `0x147ecbb5c5127d982ee1362d2c2bb4267803da2eb006d150e88af6caaa0a7eaf` | data1 | quantum, identity |
 | `spore` | Spore | type | `0x685a60219309029d01310311dba953d67029170ca4848a4ff638e57002130a0d` | data1 | nft, Spore |
 | `spore` | Spore | type | `0xbbad126377d45f90a8ee120da988a2d7332c78ba8fd679aab478a19d6c133494` | data1 | nft, Spore |
 | `spore` | Spore | type | `0x0b1f412fbae26853ff7d082d422c2bdd9e2ff94ee8aaec11240a5b34cc6e890f` | type | nft, Spore |
@@ -290,9 +290,9 @@ Only on testnet, not on mainnet: `ccc_btc_lock`, `ccc_eth_lock`, `ccc_sol_lock`,
 - [RGB++ lock](https://ckb-devrel.github.io/community-scripts/rgbpp_lock.md) `rgbpp_lock` — lock · btc, RGB++ · mainnet, testnet: `N → M` Isomorphic transfer (BTC tx drives the CKB tx)
 - [SECP256K1/blake160](https://ckb-devrel.github.io/community-scripts/secp256k1_blake160.md) `secp256k1_blake160` — lock · system, identity · mainnet, testnet: `1 → N` Unlock & spend
 - [Session lock (session keys)](https://ckb-devrel.github.io/community-scripts/session_lock.md) `session_lock` — lock · identity · testnet: `owner` Owner mode: spend anything / revoke; `N → ≤1` Session spend (CKB, any payee); `recipient` Session spend (recipient-scoped, 112B / 160B); `token` Token session (128B / 160B, u128 xUDT/sUDT-like amounts)
-- [SHRINCS post-quantum lock](https://ckb-devrel.github.io/community-scripts/shrincs_lock.md) `shrincs_lock` — lock · identity, quantum · testnet: `1 → N` SHRINCS signature unlock (stateful 324B / stateless 2568B)
+- [SHRINCS post-quantum lock](https://ckb-devrel.github.io/community-scripts/shrincs_lock.md) `shrincs_lock` — lock · quantum, identity · testnet: `1 → N` SHRINCS signature unlock (stateful 324B / stateless 2568B)
 - [Single Use Lock](https://ckb-devrel.github.io/community-scripts/single_use_lock.md) `single_use_lock` — lock · proxy, ckb-proxy-locks · mainnet, testnet: `A` Spend together with a given OutPoint
-- [Quantum-resistant SPHINCS+ Lock](https://ckb-devrel.github.io/community-scripts/sphincs_lock.md) `sphincs_lock` — lock · identity, quantum · mainnet, testnet: `A` M-of-N SPHINCS+ (SLH-DSA, FIPS 205) multisig unlock; single key is the 1-of-1 case
+- [Quantum-resistant SPHINCS+ Lock](https://ckb-devrel.github.io/community-scripts/sphincs_lock.md) `sphincs_lock` — lock · quantum, identity · mainnet, testnet: `A` M-of-N SPHINCS+ (SLH-DSA, FIPS 205) multisig unlock; single key is the 1-of-1 case
 - [Spore](https://ckb-devrel.github.io/community-scripts/spore.md) `spore` — type · nft, Spore · mainnet, testnet: `0 → 1` Mint; `1 → 1` Transfer; `1 → 0` Burn
 - [Stable++ Asset](https://ckb-devrel.github.io/community-scripts/stablepp_asset.md) `stablepp_asset` — type · token, defi · mainnet: `?` Identification only: facts verifiable on chain
 - [Stable++ Intent Lock](https://ckb-devrel.github.io/community-scripts/stablepp_intent_lock.md) `stablepp_intent_lock` — lock · defi · mainnet: `?` Identification only: facts verifiable on chain

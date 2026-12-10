@@ -2,7 +2,7 @@
 
 > Source: cryptape/quantum-resistant-lock-script / contracts/c-sphincs-all-in-one-lock/ckb-sphincsplus-root-lock.c, docs/advanced.md　·　mainnet 0x302d…cedf (type) / testnet 0x147e…7eaf (data1)　·　deployments in README.md
 
-- id: `sphincs_lock` · lock script · networks: mainnet, testnet · tags: identity, quantum, open-source, cryptape
+- id: `sphincs_lock` · lock script · networks: mainnet, testnet · tags: quantum, identity, open-source, cryptape
 - links: page https://ckb-devrel.github.io/community-scripts/sphincs_lock.html · all contracts + tx decoder https://ckb-devrel.github.io/community-scripts/llms.txt · JSON https://ckb-devrel.github.io/community-scripts/contracts.json
 - source: [cryptape/quantum-resistant-lock-script@082c0a19](https://github.com/cryptape/quantum-resistant-lock-script/tree/082c0a19ce4e0b2c0b00f7b46f423f59a30afc71) · [contracts/c-sphincs-all-in-one-lock/ckb-sphincsplus-root-lock.c](https://github.com/cryptape/quantum-resistant-lock-script/blob/082c0a19ce4e0b2c0b00f7b46f423f59a30afc71/contracts/c-sphincs-all-in-one-lock/ckb-sphincsplus-root-lock.c) · [docs/advanced.md](https://github.com/cryptape/quantum-resistant-lock-script/blob/082c0a19ce4e0b2c0b00f7b46f423f59a30afc71/docs/advanced.md) (commit read when writing this spec)
 - binary vs source: unverified (deployed binary not matched to the source) — hash appears in the repo only as a deployment record or doc, which does not prove the recorded commit builds this binary (reproducible build not attempted)
